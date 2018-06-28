@@ -12,6 +12,8 @@ npm i langpack
 
 And you can also insert the [JavaScript bundled file](https://raw.githubusercontent.com/compositejs/langpack/master/dist/index.js) by `script` tag into your web page directly and use `LangPack` namespace to access.
 
+[Click here](./installation) to read more.
+
 ## Tutorial
 
 Import the package.
@@ -92,3 +94,7 @@ You can run all test cases after building by following command line.
 ```sh
 npm test
 ```
+
+## Readme in other languages
+
+- [简体中文](./shuoming)
