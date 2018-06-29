@@ -14,72 +14,13 @@ npm i langpack
 
 具体安装和引用方法，请[点击此处](./anzhuang)来进行了解。
 
-## 教程
+## 主要功能
 
-首先需要引入包及希望使用的类和函数。
+LangPack 能帮你管理网站或前端库的语言包，以及相关资源。
 
-```typescript
-import { Resources, setLanguage } from 'langpack'
-```
+以下是本库的几个核心功能，可以点击进入查看详情（部分内容为英文），其中示例默认以 Type Script 语言书写。
 
-如果你是直接在网页中通过`script`标签引入脚本，可以使用全局变量`LangPack`来获取所有类和属性。
-
-```typescript
-const { Resources, setLanguage } = LangPack;
-```
-
-然后你可以为你的 Web 应用创建一个资源集。
-
-```typescript
-const res = new Resources();
-```
-
-接下来，可以开始注册语言包。
-
-```typescript
-res.register({
-    language: "en",
-    strings: {
-        hello: "Hello",
-        bye: "Bye"
-    }
-});
-res.register({
-    language: ["zh-Hans", "zh-CN", "zh-SG"],
-    strings: {
-        hello: "你好",
-        bye: "再见"
-    }
-});
-```
-
-随后，便可以获取具体的文本了。
-
-```typescript
-res.getLocaleString("hello");
-```
-
-如果你当前的系统为简体中文，那么以上会输出字符串`你好`。
-
-你还可以非常简单地更新其中的字符串。
-
-```typescript
-// You can set the string in the specific language.
-// The 1st argument is than language code, null for current.
-res.setString(null, "hello", "嗨");
-```
-
-默认情况下，当前语言会来自浏览器。如果你需要强制修改语言，可以使用以下方法。
-
-```typescript
-setLanguage("en-US");
-```
-
-你还可以创建一个只读的实例，用于读取里面的内容，而不能进行注册、设置和更改。
-
-```typescript
-export res.readonly;
-```
+- [本地化](./localization) - 一套提供本地化和全球化的工具，并能通过浏览器自动获取当前语言环境。
 
 ## 编译和测试
 
