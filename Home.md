@@ -10,7 +10,7 @@ You can install this by [npm](https://www.npmjs.com/package/langpack).
 npm i langpack
 ```
 
-And you can also insert the [JavaScript bundled file](https://raw.githubusercontent.com/compositejs/langpack/master/dist/index.js) by `script` tag into your web page directly and use `LangPack` namespace to access.
+And you can also insert the [JavaScript bundled file](https://github.com/compositejs/langpack/raw/master/dist/index.js) by `script` tag into your web page directly and use `LangPack` namespace to access.
 
 [Click here](./installation) to read more.
 
@@ -39,3 +39,9 @@ npm test
 ## Readme in other languages
 
 - [简体中文](./shuoming)
+
+## License
+
+This project is [MIT Licensed](https://github.com/compositejs/langpack/blob/master/LICENSE).
+
+Please feel free to import this into your project. And you can also clone or fork the repository as you want.
