@@ -10,7 +10,7 @@ You can install this by [npm](https://www.npmjs.com/package/langpack).
 npm i langpack
 ```
 
-And you can also insert the [JavaScript bundled file](https://github.com/compositejs/langpack/raw/master/dist/index.js) by `script` tag into your web page directly and use `LangPack` namespace to access.
+And you can also insert the [JavaScript bundled file](https://unpkg.com/langpack/dist/index.js) by `script` tag into your web page directly and use `LangPack` namespace to access.
 
 [Click here](./installation) to read more.
 
