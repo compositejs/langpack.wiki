@@ -52,7 +52,7 @@ console.info(res.getLocaleString("name"));
 
 ## Insert script file
 
-You can download the [bundle file](https://raw.githubusercontent.com/compositejs/langpack/master/dist/index.js) and insert it into your web page, then you can use the global namespace `LangPack`. Following is a sample.
+You can download the [bundle file](https://unpkg.com/langpack/dist/index.js) and insert it into your web page, then you can use the global namespace `LangPack`. Following is a sample.
 
 ```typescript
 const { Resources } = LangPack;
